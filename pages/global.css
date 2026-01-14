@@ -1,0 +1,164 @@
+@import url('https://fonts.cdnfonts.com/css/ds-marker-felt');
+
+
+html{
+    font-family: 'DS Marker Felt', sans-serif;
+    font-weight: bold;
+    background: radial-gradient(rgb(30, 29, 29), black);
+}
+
+header{
+
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+
+    background: linear-gradient(black, rgb(83,2,2));
+    max-height: 100px;
+    top: 0;
+    position: fixed;
+    width: 100%;
+}
+
+body {
+    margin: 120px 0 0 0;
+	min-height: 100vh;
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+}
+
+
+#title{
+    margin: 10px;
+}
+
+
+#menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#menu a{
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    color: rgb(255, 255, 255);
+    line-height: 1;
+    position: relative;
+}
+
+#menu a::after{
+    content: '';
+    width: 0%;
+    height: 5px;
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+
+#menu a:hover:after{
+    width: 100%;
+}
+
+#search-bar{
+    display: flex;
+    align-items: center;
+    width: 25%;
+    height: 30px;
+    padding: 3px;
+
+}
+
+#search-bar input{
+    border: none;
+    margin-left: 5px;
+    background: transparent;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#search-bar input:focus{
+    outline: none;
+}
+
+#search-bar input::placeholder{
+    color: #ffffff9a;
+    font-weight: bold;
+}
+
+#search-bar svg{
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 5px;
+    color: white;
+}
+
+#website_name_picture{
+    width: 130px;
+}
+
+.login_div a{
+    text-decoration: none;
+    color: white;
+
+}
+
+.login_div svg{
+    width: 30px;
+    height: 30px;
+}
+
+#menu svg{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.menu_div_page{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    margin-left: 50px;
+}
+
+form button{
+    background:transparent;
+    border: none;
+    color: white;
+    font-family: 'DS Marker Felt', sans-serif;
+    font-weight: bold;
+}
+
+form svg{
+    fill: white;
+}
+
+.button-modif{
+    color: black;
+    border: solid 2px white;
+    background: white;
+}
+
+#saison > form{
+    min-height: 100%;
+}
+
+#saison > form > button{
+    min-height: 100%;
+}

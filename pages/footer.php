@@ -1,0 +1,1 @@
+<p>Les différents éléments de cette page proviennent de <a href='https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal'>Wikipédia</a>, <a href='https://www.allocine.fr/'>allociné</a>.</p>

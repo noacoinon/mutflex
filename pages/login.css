@@ -1,0 +1,101 @@
+body {
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(8px);
+    z-index: 1;
+}
+
+#form {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    border-radius: 16px;
+    min-width: 300px;
+    max-width: 400px;
+    height: 170px;
+    max-height: 200px;
+    margin: 100px auto;
+    box-shadow: 0 0 15px rgba(63, 59, 59, 0.2);
+    display:grid;
+    justify-content:center;
+    align-items:center;
+}
+
+#input_login{
+    display:grid;
+    justify-content:center;
+    align-items:center;
+    padding-top: 25px;
+}
+
+#input_login input{
+    background-color: transparent;
+    border-color: white;
+    border-radius: 10px;
+    border-width: 3px;
+    border-style: solid;
+    min-width: 200px;
+    margin-bottom: 12px;
+    min-height: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+#input_login input::placeholder{
+    padding-left: 5px;
+}
+
+#button_login_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 15px;
+}
+
+#button_login_div button{
+    background-color: white;
+    border-radius: 6px ;
+    border: none;
+
+    width: 120px;
+    height: 30px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    size: 15px;
+    color: black;
+}
+
+#error-form{
+    color: white;
+    font-weight: none;
+}
+
+#error_form_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#back_button{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+#back_button svg{
+    width: 20px;
+    height: 20px;
+    fill: white;
+}

@@ -1,0 +1,29 @@
+#realisateurs{
+    display: flex;
+    padding-top: 50px;
+    justify-content: center;
+}
+
+.realisateur form{
+    max-height: 300px;
+    max-width: 300px;
+}
+
+.realisateur button{
+    height: 100%;
+    max-width: 100%;
+}
+
+.realisateur img{
+    height: 100%;
+    border: solid 2px white;
+    border-radius: 6px;
+}
+
+#episode{
+    margin: 50px;
+}
+
+#infos > :nth-child(){
+    margin: 10px;
+}

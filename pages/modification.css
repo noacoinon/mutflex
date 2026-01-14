@@ -1,0 +1,198 @@
+#modif-button
+{
+    display:flex;
+    height: 100%;
+    width: 100%;
+    margin-top: 150px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+form
+{
+    color: black;
+}
+
+input
+{
+    color:black;
+    height: auto ;
+    width: auto;
+    max-height: 100%;
+    max-width: 100%;
+}
+
+select
+{
+    height: 150px;
+    min-height: max-content;
+    content: normal;
+    overflow-y: scroll;
+}
+
+form[name="modification-saison"] 
+{
+    background-color: white;
+    max-width: 800px;
+    display: inline-grid;
+    justify-content: center;
+    align-content: center;
+    justify-self: center;
+    padding: 30px;
+    border: 8px solid;
+    border-color:rgb(83,2,2);
+    border-radius: 8px;
+}
+
+form[name="modification-saison"] > input
+{
+    margin: 30px;
+}
+
+form[name="modification-saison"] > select
+{
+    margin: 30px;
+}
+
+form[name="modification-acteur"] 
+{
+    background-color: white;
+    max-width: 800px;
+    display: inline-grid;
+    justify-content: center;
+    align-content: center;
+    justify-self: center;
+    padding: 30px;
+    border: 8px solid;
+    border-color:rgb(83,2,2);
+    border-radius: 8px;
+}
+
+form[name="modification-acteur"] > input
+{
+    margin: 30px;
+}
+
+form[name="modification-acteur"] > select
+{
+    margin: 30px;
+}
+
+form[name="modification-realisateur"] 
+{
+    background-color: white;
+    max-width: 800px;
+    display: inline-grid;
+    justify-content: center;
+    align-content: center;
+    justify-self: center;
+    padding: 30px;
+    border: 8px solid;
+    border-color:rgb(83,2,2);
+    border-radius: 8px;
+}
+
+form[name="modification-realisateur"] > input
+{
+    margin: 30px;
+}
+
+form[name="modification-realisateur"] > select
+{
+    margin: 30px;
+}
+
+form[name="modification-serie"] 
+{
+    background-color: white;
+    max-width: 800px;
+    display: inline-grid;
+    justify-content: center;
+    align-content: center;
+    justify-self: center;
+    padding: 30px;
+    border: 8px solid;
+    border-color:rgb(83,2,2);
+    border-radius: 8px;
+}
+
+form[name="modification-serie"] > input
+{
+    margin: 30px;
+}
+
+form[name="modification-serie"] > select
+{
+    margin: 30px;
+}
+
+form[name="modification-episode"] 
+{
+    background-color: white;
+    max-width: 800px;
+    display: inline-grid;
+    justify-content: center;
+    align-content: center;
+    justify-self: center;
+    padding: 30px;
+    border: 8px solid;
+    border-color:rgb(83,2,2);
+    border-radius: 8px;
+}
+
+form[name="modification-episode"] > input
+{
+    margin: 30px;
+}
+
+form[name="modification-episode"] > select
+{
+    margin: 30px;
+}
+
+form[name="modification-episode"] > button{
+    border: solid 2px ;
+    border-color:rgb(83,2,2);
+    width: 50px;
+    justify-self: center;
+    border-radius: 6px;
+    
+    color: black;
+}
+
+form[name="modification-serie"] > button{
+    border: solid 2px;
+    border-color:rgb(83,2,2);
+    width: 50px;
+    justify-self: center;
+    border-radius: 6px;
+    color: black;
+}
+
+form[name="modification-realisateur"] > button{
+    border: solid 2px;
+    border-color:rgb(83,2,2);
+    width: 50px;
+    justify-self: center;
+    border-radius: 6px;
+    color: black;
+}
+
+form[name="modification-saison"] > button{
+    border: solid 2px;
+    border-color:rgb(83,2,2);
+    width: 50px;
+    justify-self: center;
+    border-radius: 6px;
+    color: black;
+}
+
+form[name="modification-acteur"] > button{
+    border: solid 2px;
+    border-color:rgb(83,2,2);
+    width: 50px;
+    justify-self: center;
+    border-radius: 6px;
+    color: black;
+}

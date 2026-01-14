@@ -1,0 +1,49 @@
+#infos{
+    display: flex;
+    justify-content: center;
+}
+
+#infos img{
+    max-height: 400px;
+    object-fit: cover;
+    border: solid 2px white;
+    border-radius: 6px;
+}
+
+#infos-serie{
+    color: white;
+    padding-left: 20px;
+}
+
+#infos-serie h1{
+    font-size: 50px;
+    font-size: 80px;
+    margin: 10px;
+    margin-left: 0;
+}
+
+#saisons{
+    display: flex;
+    padding-top: 50px;
+    justify-content: center;
+}
+
+#saisons form{
+    max-height: 300px;
+    max-width: 300px;
+}
+
+#saisons button{
+    height: 100%;
+    max-width: 100%;
+}
+
+#saisons img{
+    height: 100%;
+    border: solid 2px white;
+    border-radius: 6px;
+}
+
+#synopsis{
+    max-width: 600px;
+}
